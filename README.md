@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Denis Emoru 👋
 
-<!--
-**denisemoru128-cmyk/denisemoru128-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Frontend Developer
 
-Here are some ideas to get you started:
+I build modern, fast websites for clients — for businesses, clubs, schools, and brands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 What I Do
+- 🌐 Building responsive websites for clients
+- 💻 Frontend Development — React, JavaScript, HTML & CSS
+- 🎨 Turning ideas into clean, professional websites
+- ⚽ Currently working on projects like OLINGA FC
+
+### 🛠️ Tech Stack
+HTML5 | CSS3 | JavaScript | React | Tailwind CSS | Git
+
+### 📫 Connect With Me
+- GitHub: github.com/denisemoru128-cmyk
+- Instagram: @disii255
+
+---
+
+> "Code. Build. Repeat."
